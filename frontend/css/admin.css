@@ -1,0 +1,184 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Table Tabs */
+#tableTabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.tabButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tabButton:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.tabButton.active {
+    background-color: #0056b3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Table Container */
+#tableContainer {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    padding: 20px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+}
+
+th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+    color: #333;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Delete Button */
+button.deleteBtn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button.deleteBtn:hover {
+    background-color: #cc0000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .tabButton {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Apply fade-in animation to table rows */
+tr {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Additional Enhancements */
+/* Gradient Background for Table Header */
+th {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+}
+
+/* Hover Effect for Table Header */
+th:hover {
+    background: linear-gradient(135deg, #0056b3, #007bff);
+}
+
+/* Gradient Background for Active Tab Button */
+.tabButton.active {
+    background: linear-gradient(135deg, #0056b3, #007bff);
+}
+
+/* Gradient Background for Delete Button */
+button.deleteBtn {
+    background: linear-gradient(135deg, #ff4d4d, #cc0000);
+}
+
+/* Hover Effect for Delete Button */
+button.deleteBtn:hover {
+    background: linear-gradient(135deg, #cc0000, #ff4d4d);
+}
+
+/* Add a subtle border to the table container */
+#tableContainer {
+    border: 1px solid #ddd;
+}
+
+/* Add a hover effect to the table container */
+#tableContainer:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Add a transition to the table container */
+#tableContainer {
+    transition: box-shadow 0.3s ease;
+}
+
+/* Add a hover effect to the table rows */
+tr:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+
+/* Add a transition to the table rows */
+tr {
+    transition: transform 0.3s ease;
+}
+
+/* Add a hover effect to the table cells */
+td:hover {
+    background-color: #e0e0e0;
+    transition: background-color 0.3s ease;
+}
+
+/* Add a transition to the table cells */
+td {
+    transition: background-color 0.3s ease;
+}

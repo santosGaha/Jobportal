@@ -1,0 +1,186 @@
+/* General Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #007f5f, #2a9d8f); /* Teal gradient background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #222;
+    overflow: hidden; /* Prevent scrollbars during animations */
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Left Side: Branding / Header */
+.branding {
+    flex: 1;
+    max-width: 50%;
+    padding-right: 2rem;
+    animation: slideInLeft 1s ease-out; /* Animation for branding */
+}
+
+.branding h1 {
+    color: rgb(0, 0, 0);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    animation: fadeIn 1.5s ease-in-out; /* Animation for heading */
+}
+
+.branding p {
+    color: rgba(252, 252, 252, 0.8);
+    font-size: 1.2rem;
+    animation: fadeIn 2s ease-in-out; /* Animation for tagline */
+}
+
+/* Right Side: Auth Container */
+.auth-container {
+    flex: 1;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: slideInRight 1s ease-out; /* Animation for auth container */
+}
+
+.auth-container h2 {
+    color: #007f5f;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out; /* Animation for heading */
+}
+
+/* Input Group Styling */
+.input-group {
+    margin-bottom: 1rem;
+    animation: fadeIn 2s ease-in-out; /* Animation for input fields */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease-in-out;
+    background-color: #f5f5f5;
+}
+
+.input-group input:focus {
+    border-color: #e76f51;
+    box-shadow: 0 0 6px rgba(231, 111, 81, 0.4);
+    outline: none;
+    background-color: #fff;
+}
+
+/* Button Styling */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #e76f51, #f4a261); /* Orange gradient */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeIn 2.5s ease-in-out; /* Animation for button */
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(231, 111, 81, 0.3);
+}
+
+/* Extra Links Styling */
+.extra-links {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #555;
+    animation: fadeIn 3s ease-in-out; /* Animation for links */
+}
+
+.extra-links a {
+    color: #e76f51;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.extra-links a:hover {
+    color: #f4a261;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .branding {
+        max-width: 100%;
+        padding-right: 0;
+        margin-bottom: 2rem;
+    }
+
+    .branding h1 {
+        font-size: 2rem;
+    }
+
+    .branding p {
+        font-size: 1rem;
+    }
+
+    .auth-container {
+        max-width: 100%;
+    }
+}
+
+/* Animations */
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

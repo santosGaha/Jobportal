@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="../css/notification.css"> <!-- Link to the external CSS file -->
+</head>
+<body>
+    <h1>User Dashboard</h1>
+    <div id="notificationsList">
+        <h3>Notifications</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Message</th>
+                    <th>Status</th>
+                    <th>Created At</th>
+                </tr>
+            </thead>
+            <tbody id="notificationsTable">
+                <!-- Example Notifications -->
+                <tr class="approved read">
+                    <td>Your request has been approved.</td>
+                    <td>Approved</td>
+                    <td>2023-10-01 10:00 AM</td>
+                </tr>
+                <tr class="pending">
+                    <td>Your request is pending review.</td>
+                    <td>Pending</td>
+                    <td>2023-10-02 11:30 AM</td>
+                </tr>
+                <tr class="rejected">
+                    <td>Your request has been rejected.</td>
+                    <td>Rejected</td>
+                    <td>2023-10-03 09:15 AM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

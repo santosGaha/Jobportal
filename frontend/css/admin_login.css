@@ -1,0 +1,140 @@
+/* Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Admin Login Form Container */
+#adminLoginForm {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for the form */
+#adminLoginForm:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Input Fields */
+#adminLoginForm input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #dfe6e9;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+/* Focus state for inputs */
+#adminLoginForm input:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.3);
+    background-color: #fff;
+}
+
+/* Placeholder styling */
+#adminLoginForm input::placeholder {
+    color: #95a5a6;
+    font-size: 0.95rem;
+}
+
+/* Login Button */
+#adminLoginForm button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+#adminLoginForm button:hover {
+    background: linear-gradient(135deg, #2980b9, #3498db);
+    transform: translateY(-2px);
+}
+
+/* Button active (click) effect */
+#adminLoginForm button:active {
+    transform: translateY(0);
+}
+
+/* Accessibility: Button focus state */
+#adminLoginForm button:focus {
+    outline: 2px solid #2980b9;
+    outline-offset: 4px;
+}
+
+/* Spacing between input fields and button */
+#adminLoginForm input, #adminLoginForm button {
+    margin-bottom: 18px;
+}
+
+/* Error Message Styling */
+#error-message {
+    color: #e74c3c;
+    font-size: 0.95rem;
+    margin-top: 12px;
+    display: none; /* Hidden by default */
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #adminLoginForm {
+        padding: 30px;
+        max-width: 90%; /* Better fit for smaller screens */
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Additional Enhancements */
+/* Add a subtle animation to the form on page load */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#adminLoginForm {
+    animation: fadeIn 0.6s ease-out;
+}
